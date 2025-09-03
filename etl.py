@@ -20,7 +20,7 @@ PROCESO_DESCRIPCION = os.getenv(
 FILTER_CRITERIA = os.getenv("FILTER_CRITERIA", "Tech")  # filtro único solicitado
 
 # Flags
-MONGO_ENABLED = os.getenv("MONGO_ENABLED", "0") == "1"   # DRY-RUN por defecto
+MONGO_ENABLED = os.getenv("MONGO_ENABLED", "1") == "1"   # DRY-RUN por defecto
 API_ENABLED   = os.getenv("API_ENABLED", "1") == "1"     # API ON por defecto
 SCHEDULE_EVERY_MINUTES = int(os.getenv("SCHEDULE_EVERY_MINUTES", "0"))  # 0 => run once
 
